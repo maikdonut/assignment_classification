@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+jupyter
+joblib
+nltk
+spacy
+imbalanced-learn
+optuna
+transformers
+sentence-transformers
+torch

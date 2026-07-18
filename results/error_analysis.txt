@@ -1,0 +1,43 @@
+Всего примеров: 1169
+Ошибок: 343 (29.3%)
+
+Распределение ошибок (true -> predicted):
+  neutral -> negative: 108
+  positive -> neutral: 66
+  neutral -> positive: 58
+  negative -> neutral: 43
+  positive -> negative: 38
+  negative -> positive: 30
+
+Примеры ошибок (первые 10):
+------------------------------------------------------------
+Текст: $RAD All my charts are flashing oversold.
+True: neutral | Predicted: positive
+------------------------------------------------------------
+Текст: Operating loss landed at EUR39m including one-offs and at EUR27m excluding one-offs .
+True: neutral | Predicted: negative
+------------------------------------------------------------
+Текст: The liquidity providing was interrupted on May 11 , 2007 when Aspocomp Group Oyj 's shares traded below 0.50 cent ( Aspocomp 's stock exchange release 11.5.2007 ) .
+True: negative | Predicted: neutral
+------------------------------------------------------------
+Текст: Tesco set to sell Kipa, Giraffe businesses - Sky News
+True: negative | Predicted: positive
+------------------------------------------------------------
+Текст: $GPS Gap September Comparable Store Sales -4%
+True: negative | Predicted: positive
+------------------------------------------------------------
+Текст: Intertek Group announces strategic update outlining its plan
+True: neutral | Predicted: positive
+------------------------------------------------------------
+Текст: The sale will allow Campofrio to focus on its recently announced takeover of Groupe Smithfield Holdings , the European unit of Smithfield Foods Inc. ( SFD ) of the U.S.
+True: neutral | Predicted: positive
+------------------------------------------------------------
+Текст: Finnish media group Talentum has issued a profit warning .
+True: neutral | Predicted: negative
+------------------------------------------------------------
+Текст: Under the terms of the off-take agreement with Talvivaara , Cameco will provide an up-front investment , to a maximum of $ 60 million , to cover the construction cost of the uranium extraction circuit .
+True: positive | Predicted: neutral
+------------------------------------------------------------
+Текст: S&P has kept its `` sell '' rating , while Nordea and UBS have reaffirmed their `` buy '' recommendations .
+True: neutral | Predicted: positive
+------------------------------------------------------------

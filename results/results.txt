@@ -1,0 +1,7 @@
+| Метод                        | Macro F1  | Улучшение  |
+|------------------------------|-----------|------------|
+| baseline                     | 0.5634    | -          |
+| baseline + features          | 0.6601    | +17.2%     |
+| baseline + lemmatization     | 0.6557    | +16.4%     |
+| tf_idf + trigramms           | 0.6300    | +11.8%     |
+| random_forest                | 0.5111    | -9.3%      |

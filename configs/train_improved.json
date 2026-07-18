@@ -1,0 +1,10 @@
+{
+  "input_path": "data/processed/clean_news.csv",
+  "artifact_path": "models/best_bundle.joblib",
+  "model_path": "models/best_model.joblib",
+  "vectorizer_path": "models/vectorizer.joblib",
+  "scaler_path": "models/scaler.joblib",
+  "features_path": "models/features.joblib",
+  "test_size": 0.2,
+  "random_state": 42
+}
